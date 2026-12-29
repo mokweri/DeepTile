@@ -42,7 +42,7 @@ at Mälardalen University.
 
 - **DeepTile: Reusable INT8 CNN Inference with Fixed FPGA Hardware and
   Target-Aware Software.** O. M. Mogaka, H. Forsberg, and M. Daneshtalab.
-  Manuscript in preparation, 2026.
+  *IEEE Access*, 2026. [doi:10.1109/ACCESS.2026.3768414](https://doi.org/10.1109/ACCESS.2026.3768414)
 - **Bridging Quantization and Deployment: A Fixed-Point Workflow for FPGA
   Accelerators.** O. M. Mogaka, H. Forsberg, and M. Daneshtalab. *2025 IEEE
   28th International Symposium on Design and Diagnostics of Electronic Circuits

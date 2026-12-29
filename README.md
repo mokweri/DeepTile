@@ -314,16 +314,29 @@ history.
 
 ## Citation
 
-If you use DeepTile in your work, cite the software. Each release is archived
-on Zenodo; [10.5281/zenodo.24113454](https://doi.org/10.5281/zenodo.24113454)
-always resolves to the latest one, and v2.0.1 is
+If you use DeepTile in your work, please cite the paper,
+[doi:10.1109/ACCESS.2026.3768414](https://doi.org/10.1109/ACCESS.2026.3768414):
+
+```bibtex
+@article{mogaka2026deeptile,
+  author  = {Mogaka, Obed M. and Forsberg, H{a}kan and Daneshtalab, Masoud},
+  title   = {{DeepTile}: Reusable {INT8} {CNN} Inference with Fixed {FPGA}
+             Hardware and Target-Aware Software},
+  journal = {IEEE Access},
+  year    = {2026},
+  doi     = {10.1109/ACCESS.2026.3768414}
+}
+```
+
+The software is archived on Zenodo:
+[10.5281/zenodo.24113454](https://doi.org/10.5281/zenodo.24113454) always
+resolves to the latest release, and v2.0.1, the version the paper evaluates, is
 [10.5281/zenodo.24113455](https://doi.org/10.5281/zenodo.24113455).
 
 ```bibtex
-@software{mogaka2026deeptile,
-  author    = {Mogaka, Obed M. and Forsberg, H{\aa}kan and Daneshtalab, Masoud},
-  title     = {{DeepTile}: Reusable {INT8} {CNN} Inference with Fixed {FPGA}
-               Hardware and Target-Aware Software},
+@software{mogaka2026deeptilecode,
+  author    = {Mogaka, Obed M. and Forsberg, H{a}kan and Daneshtalab, Masoud},
+  title     = {{DeepTile}},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24113454},
@@ -335,7 +348,7 @@ The models, run records and baseline scripts of v2.0.1:
 
 ```bibtex
 @dataset{mogaka2026deeptileartifacts,
-  author    = {Mogaka, Obed M. and Forsberg, H{\aa}kan and Daneshtalab, Masoud},
+  author    = {Mogaka, Obed M. and Forsberg, H{a}kan and Daneshtalab, Masoud},
   title     = {{DeepTile} v2.0.1: Quantized Models, Run Records and Baseline Scripts},
   year      = {2026},
   publisher = {Zenodo},
